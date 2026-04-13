@@ -17,10 +17,11 @@ De maneira geral, o MPS-BR contribui para o aumento da produtividade, a reduçã
 # Importância do MPS-BR
 O MPS-BR possui grande relevância, principalmente para micro, pequenas e médias empresas, pois foi desenvolvido considerando as características e necessidades do mercado brasileiro. Diferentemente de outros modelos mais complexos e de alto custo, ele oferece uma alternativa mais acessível, possibilitando que empresas de diferentes portes adotem práticas de melhoria de processos.
 Ao implementar o MPS-BR, as organizações passam a desenvolver uma cultura voltada à qualidade, na qual os processos são constantemente avaliados e aprimorados. Isso não apenas contribui para uma melhor execução das atividades internas, mas também impacta positivamente os resultados do negócio.
-Como consequência, as empresas conseguem crescer de forma mais estruturada, melhorar seu desempenho, aumentar sua competitividade e estimular a inovação. Dessa forma, o MPS-BR se consolida como uma ferramenta estratégica importante para o desenvolvimento sustentável das organizações.        
-         
-# Metodologia                                                                                                                                                 O MPS-BR (Melhoria de Processo do Software Brasileiro) é um modelo criado pela SOFTEX com o objetivo de ajudar empresas a melhorar seus processos de desenvolvimento de software de forma estruturada e acessível. Ele é organizado em três componentes principais chamados Guias, que juntos orientam o que deve ser feito, como verificar os resultados e como o modelo funciona no mercado.
-
+Como consequência, as empresas conseguem crescer de forma mais estruturada, melhorar seu desempenho, aumentar sua competitividade e estimular a inovação. Dessa forma, o MPS-BR se consolida como uma ferramenta estratégica importante para o desenvolvimento sustentável das organizações.
+ 
+# METODOLOGIA
+O MPS-BR (Melhoria de Processo do Software Brasileiro) é um modelo criado pela SOFTEX com o objetivo de ajudar empresas a melhorar seus processos de desenvolvimento de software de forma estruturada e acessível. Ele é organizado em três componentes principais chamados Guias, que juntos orientam o que deve ser feito, como verificar os resultados e como o modelo funciona no mercado.     
+     
 # MR-MPS
 O MR-MPS (Modelo de Referência) é a base do programa, pois define os processos que a empresa deve implementar e os níveis de maturidade que ela pode alcançar. Ele descreve boas práticas de engenharia de software e organiza a evolução das empresas em níveis que vão do mais básico ao mais avançado. A ideia central é permitir uma evolução gradual, onde a empresa começa com práticas mais simples e, conforme ganha experiência e organização, avança para níveis mais altos, com processos mais controlados e eficientes.
 
