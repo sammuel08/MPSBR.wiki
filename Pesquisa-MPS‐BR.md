@@ -30,3 +30,71 @@ O MA-MPS (Método de Avaliação) é o guia que explica como verificar se a empr
 
 # MN-MPS
 O MN-MPS (Modelo de Negócio) define como o programa MPS-BR é aplicado no mercado, estabelecendo regras de funcionamento e organização. Ela determina quem pode atuar no processo, como as Instituições Implementadoras (IIs), que auxiliam as empresas na adoção do modelo, e as Instituições Avaliadoras (IAs), responsáveis pela avaliação oficial.
+
+# Categorias e Áreas de Capacidade no MPS-BR
+
+## Categorias de Processos no MPS-BR
+
+No modelo MPS-BR, os processos são organizados em categorias para estruturar as práticas de melhoria e facilitar sua implementação nas organizações. Essa divisão permite melhor compreensão do papel de cada processo dentro da gestão e desenvolvimento de software.
+
+Os processos são agrupados em três categorias principais:
+
+### Processos Fundamentais
+
+Englobam atividades diretamente relacionadas ao desenvolvimento e manutenção de software. Incluem práticas como levantamento de requisitos, projeto da solução, construção do software, integração de componentes, testes e validação do produto final. Esses processos constituem o núcleo da produção de software dentro da organização.
+
+### Processos de Apoio
+
+São responsáveis por fornecer suporte aos processos fundamentais, garantindo que sua execução ocorra com qualidade, controle e conformidade. Nessa categoria estão processos como garantia da qualidade, medição, gerência de configuração, verificação, validação e aquisição.
+
+### Processos Organizacionais
+
+Abrangem práticas voltadas à gestão estratégica e à melhoria contínua da organização. Incluem definição do processo organizacional, treinamento, gestão de recursos humanos, melhoria de processos e gerenciamento do conhecimento organizacional.
+
+A categorização dos processos no MPS-BR contribui para uma implementação estruturada do modelo, promovendo maior organização, rastreabilidade e eficiência operacional.
+
+---
+
+## Áreas de Capacidade no MPS-BR
+
+As áreas de capacidade representam o nível de controle, institucionalização e efetividade com que os processos são executados dentro da organização. Elas permitem avaliar não apenas a existência de um processo, mas também sua qualidade, padronização e capacidade de melhoria contínua.
+
+A capacidade dos processos é medida por meio de atributos de processo, que avaliam diferentes aspectos de implementação e gerenciamento:
+
+### AP 1.1 – O processo é executado
+
+Verifica se o processo é realizado corretamente e se atinge os resultados esperados para seu propósito.
+
+### AP 2.1 – O processo é gerenciado
+
+Avalia se a execução do processo é planejada, monitorada e controlada pela organização.
+
+### AP 2.2 – Os produtos de trabalho são gerenciados
+
+Analisa se os artefatos e documentos gerados pelo processo são adequadamente controlados, versionados e mantidos.
+
+### AP 3.1 – O processo é definido
+
+Verifica se o processo possui padronização, documentação formal e definição organizacional clara.
+
+### AP 3.2 – O processo está implementado
+
+Avalia se o processo padronizado está efetivamente sendo aplicado na prática pela organização.
+
+### AP 4.1 – O processo é medido
+
+Verifica se métricas e indicadores são utilizados para monitorar quantitativamente o desempenho do processo.
+
+### AP 4.2 – O processo é controlado
+
+Avalia se o processo é controlado com base em dados e mantido dentro de limites de desempenho previamente estabelecidos.
+
+### AP 5.1 – O processo é objeto de inovação
+
+Analisa se melhorias e inovações são identificadas e implementadas para aperfeiçoar continuamente o processo.
+
+### AP 5.2 – O processo é otimizado continuamente
+
+Verifica se a organização atua de forma proativa na otimização constante dos processos, visando maior eficiência e qualidade.
+
+As áreas de capacidade são fundamentais para avaliar o grau de institucionalização e eficácia dos processos no MPS-BR, permitindo às organizações identificar oportunidades de melhoria, aumentar a previsibilidade operacional e elevar a qualidade de seus produtos e serviços.
