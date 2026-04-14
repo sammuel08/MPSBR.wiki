@@ -101,13 +101,13 @@ As áreas de capacidade são fundamentais para avaliar o grau de institucionaliz
 
 # DESAFIOS DE IMPLEMENTAÇÃO
 
-A implementação do MPS.BR dentro de uma empresa pode trazer muitos benefícios, mas não é algo fácil de colocar em prática. Existem alguns desafios importantes que precisam ser superados durante o processo. Um dos principais desafios é a mudança na forma de trabalhar da empresa. Muitas organizações não têm processos bem definidos ou documentados, então, quando começam a aplicar o MPS.BR, precisam se adaptar a uma nova maneira de organizar as atividades. Isso pode causar certa resistência por parte dos funcionários no início.
+  A implementação do MPS.BR dentro de uma empresa pode trazer muitos benefícios, mas não é algo fácil de colocar em prática. Existem alguns desafios importantes que precisam ser superados durante o processo. Um dos principais desafios é a mudança na forma de trabalhar da empresa. Muitas organizações não têm processos bem definidos ou documentados, então, quando começam a aplicar o MPS.BR, precisam se adaptar a uma nova maneira de organizar as atividades. Isso pode causar certa resistência por parte dos funcionários no início.
 
-Outro ponto importante é que a implementação do MPS.BR não acontece de uma hora para outra. É um processo que leva tempo, porque envolve organização, testes e ajustes até que tudo funcione corretamente. Por isso, a empresa precisa ter paciência e um bom planejamento. Além disso, a questão do treinamento da equipe é fundamental. Os funcionários precisam aprender como funcionam os novos processos e como aplicá-los no dia a dia. Isso exige dedicação e, muitas vezes, o apoio de especialistas.
+  Outro ponto importante é que a implementação do MPS.BR não acontece de uma hora para outra. É um processo que leva tempo, porque envolve organização, testes e ajustes até que tudo funcione corretamente. Por isso, a empresa precisa ter paciência e um bom planejamento. Além disso, a questão do treinamento da equipe é fundamental. Os funcionários precisam aprender como funcionam os novos processos e como aplicá-los no dia a dia. Isso exige dedicação e, muitas vezes, o apoio de especialistas.
 
-Embora o MPS.BR seja mais acessível do que outros modelos, ainda existem custos envolvidos, como treinamentos, consultorias e avaliações. Para algumas empresas, isso pode ser um obstáculo. Além disso, empresas que já são mais desorganizadas podem ter dificuldade no início, porque o MPS.BR exige um maior controle das atividades, como documentação, prazos e qualidade do que está sendo desenvolvido.
+  Embora o MPS.BR seja mais acessível do que outros modelos, ainda existem custos envolvidos, como treinamentos, consultorias e avaliações. Para algumas empresas, isso pode ser um obstáculo. Além disso, empresas que já são mais desorganizadas podem ter dificuldade no início, porque o MPS.BR exige um maior controle das atividades, como documentação, prazos e qualidade do que está sendo desenvolvido.
 
-Por fim, um desafio importante é manter a melhoria contínua do MPS.BR. Não basta só implementar e parar por aí. A empresa precisa continuar melhorando seus processos com o tempo, o que exige comprometimento. O MPS.BR é um processo que requer esforço e dedicação para ser bem-sucedido.
+  Por fim, um desafio importante é manter a melhoria contínua do MPS.BR. Não basta só implementar e parar por aí. A empresa precisa continuar melhorando seus processos com o tempo, o que exige comprometimento. O MPS.BR é um processo que requer esforço e dedicação para ser bem-sucedido.
 
 # PRINCIPAIS MODELOS
 
