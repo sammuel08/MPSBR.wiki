@@ -100,3 +100,23 @@ Verifica se a organização atua de forma proativa na otimização constante dos
 As áreas de capacidade são fundamentais para avaliar o grau de institucionalização e eficácia dos processos no MPS-BR, permitindo às organizações identificar oportunidades de melhoria, aumentar a previsibilidade operacional e elevar a qualidade de seus produtos e serviços.
 
 # DESAFIOS DE IMPLEMENTAÇÃO
+
+A implementação do MPS.BR dentro de uma empresa pode trazer muitos benefícios, mas não é algo fácil de colocar em prática. Existem alguns desafios importantes que precisam ser superados durante o processo. Um dos principais desafios é a mudança na forma de trabalhar da empresa. Muitas organizações não têm processos bem definidos ou documentados, então, quando começam a aplicar o MPS.BR, precisam se adaptar a uma nova maneira de organizar as atividades. Isso pode causar certa resistência por parte dos funcionários no início.
+
+Outro ponto importante é que a implementação do MPS.BR não acontece de uma hora para outra. É um processo que leva tempo, porque envolve organização, testes e ajustes até que tudo funcione corretamente. Por isso, a empresa precisa ter paciência e um bom planejamento. Além disso, a questão do treinamento da equipe é fundamental. Os funcionários precisam aprender como funcionam os novos processos e como aplicá-los no dia a dia. Isso exige dedicação e, muitas vezes, o apoio de especialistas.
+
+Embora o MPS.BR seja mais acessível do que outros modelos, ainda existem custos envolvidos, como treinamentos, consultorias e avaliações. Para algumas empresas, isso pode ser um obstáculo. Além disso, empresas que já são mais desorganizadas podem ter dificuldade no início, porque o MPS.BR exige um maior controle das atividades, como documentação, prazos e qualidade do que está sendo desenvolvido.
+
+Por fim, um desafio importante é manter a melhoria contínua do MPS.BR. Não basta só implementar e parar por aí. A empresa precisa continuar melhorando seus processos com o tempo, o que exige comprometimento. O MPS.BR é um processo que requer esforço e dedicação para ser bem-sucedido.
+
+# PRINCIPAIS MODELOS
+
+diferente dentro das empresas de tecnologia:
+## 1. MR-MPS-SW:
+ Voltado para o desenvolvimento de software. Esse é o modelo mais conhecido e usado, porque ajuda as empresas a organizarem melhor todo o processo de criação de sistemas, desde o início até a entrega final. Ele foca bastante na qualidade e na organização do desenvolvimento.
+## 2. MR-MPS-SV:
+ Direcionado para serviços de TI. Ele é usado por empresas que trabalham com suporte, atendimento ou outros tipos de serviço na área de tecnologia. O objetivo é melhorar a forma como esses serviços são prestados, deixando tudo mais organizado e eficiente.
+## 3. MR-MPS-RH:
+ Voltado para a gestão de pessoas. Esse modelo tem como foco os profissionais da empresa, ajudando no desenvolvimento das equipes, na capacitação e na organização do trabalho. Isso é importante porque a qualidade do software também depende das pessoas que estão trabalhando nele.
+No geral, esses três modelos se complementam e ajudam as empresas a melhorarem tanto os processos quanto a qualidade dos resultados.
+ 
