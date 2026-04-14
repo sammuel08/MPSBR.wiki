@@ -98,3 +98,5 @@ Analisa se melhorias e inovações são identificadas e implementadas para aperf
 Verifica se a organização atua de forma proativa na otimização constante dos processos, visando maior eficiência e qualidade.
 
 As áreas de capacidade são fundamentais para avaliar o grau de institucionalização e eficácia dos processos no MPS-BR, permitindo às organizações identificar oportunidades de melhoria, aumentar a previsibilidade operacional e elevar a qualidade de seus produtos e serviços.
+
+# DESAFIOS DE IMPLEMENTAÇÃO
