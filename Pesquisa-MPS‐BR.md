@@ -111,7 +111,8 @@ Por fim, um desafio importante é manter a melhoria contínua do MPS.BR. Não ba
 
 # PRINCIPAIS MODELOS
 
-diferente dentro das empresas de tecnologia:
+O MPS.BR é dividido em três modelos principais, cada um com um foco diferente dentro das empresas de tecnologia:
+
 ## 1. MR-MPS-SW:
  Voltado para o desenvolvimento de software. Esse é o modelo mais conhecido e usado, porque ajuda as empresas a organizarem melhor todo o processo de criação de sistemas, desde o início até a entrega final. Ele foca bastante na qualidade e na organização do desenvolvimento.
 ## 2. MR-MPS-SV:
