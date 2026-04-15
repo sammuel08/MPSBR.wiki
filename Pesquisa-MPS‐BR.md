@@ -144,3 +144,6 @@ requisitos, projeto, construção, verificação e validação.
 gerência de projetos, definição de processos e análise de desempenho.
 3. Processos de Apoio: Dão suporte aos demais processos, como garantia da qualidade,
 medição e gerência de configuração
+
+# Apresentação
+https://canva.link/56fn1d6hrbg9dq3
