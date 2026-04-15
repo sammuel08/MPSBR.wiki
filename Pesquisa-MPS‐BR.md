@@ -123,6 +123,7 @@ No geral, esses três modelos se complementam e ajudam as empresas a melhorarem 
  
 
 # Níveis de Maturidade:
+
 O modelo possui sete níveis de maturidade, que representam a evolução dos processos dentro da
 organização:
 G – Parcialmente Gerenciado
@@ -137,6 +138,7 @@ nível, maior a qualidade e eficiência dos processos da empresa.
 
 
 # Áreas de Prática (Processos):
+
 As áreas de prática do MPS-BR são divididas em três grupos principais:
 1. Processos Fundamentais (Engenharia): Relacionados ao desenvolvimento do software, como
 requisitos, projeto, construção, verificação e validação.
